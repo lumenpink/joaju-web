@@ -1,0 +1,13 @@
+{
+  "abstract": "Projeto joaju-web governado conforme a norma técnica GOST v3.0.",
+  "schema_version": 1,
+  "site_type": "binary",
+  "slug": "joaju-web",
+  "summary": "Módulo joaju-web do ecossistema Gosplan",
+  "tagline": "Repositório joaju-web",
+  "tags": [
+    "gost",
+    "tulipa"
+  ],
+  "title": "joaju-web"
+}

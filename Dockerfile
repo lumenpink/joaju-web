@@ -43,7 +43,7 @@ COPY --chown=joaju:joaju public /app/public
 COPY --chown=joaju:joaju locales /app/locales
 COPY --chown=joaju:joaju site /app/site
 
-USER joaju
+USER 1000:1000
 
 EXPOSE 3000
 

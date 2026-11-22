@@ -9,7 +9,7 @@
 
 ## 1. Contexto e Motivação
 
-Com o desenvolvimento completo e a disponibilização dos motores soberanos em Rust puro:
+Com o desenvolvimento completo e a disponibilização dos motores autônomos em Rust puro:
 - `joaju-sequence` (diagramas temporais de sequência determinísticos);
 - `joaju-graph` (fluxogramas, grafos conectados, UML e topologia de nuvem);
 - `joaju-wireframe` (interfaces declarativas e wireframes);

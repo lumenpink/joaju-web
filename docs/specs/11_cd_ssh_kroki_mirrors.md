@@ -1,4 +1,4 @@
-# Especificação Técnica: Deploy Soberano via SSH no Obizero e Espelhos Kroki
+# Especificação Técnica: Deploy Autônomo via SSH no Obizero e Espelhos Kroki
 
 - **Ticket**: [#11](https://gambi.2lp.in/lumen/joaju-web/issues/11)
 - **Status**: Implementado / Validado
@@ -19,14 +19,14 @@ Adicionalmente, os serviços de renderização gráfica dependentes (`kroki` e `
 
 1. **Deploy Contínuo Seguro via SSH no Host**:
    - O runner despacha o deploy para o host `obizero` através da rede Docker interna (`172.17.0.1:22` ou variável `DEPLOY_HOST_OBIZERO`), utilizando a chave SSH autorizada `/root/.ssh/id_obitwo`.
-   - O comando opera sobre a stack soberana padronizada em `~/stacks/joaju/compose.yaml`.
+   - O comando opera sobre a stack autônoma padronizada em `~/stacks/joaju/compose.yaml`.
    - Healthcheck ativo e protocolo de rollback automático são executados via SSH.
 
-2. **Espelhos Soberanos de Imagens Kroki**:
-   - As imagens `kroki` e `kroki-mermaid` são espelhadas no registry soberano `gambi.2lp.in/lumen/`:
+2. **Espelhos Autônomos de Imagens Kroki**:
+   - As imagens `kroki` e `kroki-mermaid` são espelhadas no registry autônomo `gambi.2lp.in/lumen/`:
      - `gambi.2lp.in/lumen/mirror-kroki:0.32.1`
      - `gambi.2lp.in/lumen/mirror-kroki-mermaid:0.32.1`
-   - O manifesto `compose.yaml` passa a apontar exclusivamente para os espelhos soberanos.
+   - O manifesto `compose.yaml` passa a apontar exclusivamente para os espelhos autônomos.
 
 3. **Validação de Conformidade**:
-   - `tests/audit_registry_and_cd.sh` valida a sintaxe do deploy SSH e a utilização dos espelhos soberanos.
+   - `tests/audit_registry_and_cd.sh` valida a sintaxe do deploy SSH e a utilização dos espelhos autônomos.

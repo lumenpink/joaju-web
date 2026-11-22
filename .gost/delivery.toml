@@ -1,0 +1,5 @@
+# Manifesto Declarativo de Continuous Deployment (CD) — joaju-web
+[services]
+stack = "joaju"
+node = "obizero"
+healthz = "http://127.0.0.1:3000/healthz"

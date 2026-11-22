@@ -9,7 +9,7 @@
 
 ### 1. Escopo e Objetivos
 
-Esta especificação define a recepção de eventos de automação GitOps no repositório **Joaju Web (`joaju-web`)** via `workflow_dispatch`, permitindo a atualização automática da dependência `joaju` a partir do registry soberano `lumen` e consequente deploy contínuo no host `obizero`:
+Esta especificação define a recepção de eventos de automação GitOps no repositório **Joaju Web (`joaju-web`)** via `workflow_dispatch`, permitindo a atualização automática da dependência `joaju` a partir do registry autônomo `lumen` e consequente deploy contínuo no host `obizero`:
 
 1. **Gatilho de Despacho Remoto:** O workflow `.forgejo/workflows/ci.yaml` deve declarar `workflow_dispatch:` como gatilho oficial.
 2. **Auto-atualização GitOps da Dependência `joaju`:** Em execuções via `workflow_dispatch`, a esteira executa `cargo update -p joaju`. Se houver alteração em `Cargo.lock`, realiza commit e push para a branch `main`.
