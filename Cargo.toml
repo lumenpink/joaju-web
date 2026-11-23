@@ -1,6 +1,6 @@
 [package]
 name = "joaju-web"
-version = "0.1.0-dev.63+20261122.52bc284"
+version = "0.1.0-dev.64+20261122.5c5947d"
 edition = "2021"
 description = "HTTP microservice, Axum daemon, and web playground for the Joaju academic compiler"
 license = "Apache-2.0"
