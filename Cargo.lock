@@ -1856,7 +1856,7 @@ dependencies = [
 
 [[package]]
 name = "joaju-web"
-version = "0.1.0-dev.60+20261102.0869458"
+version = "0.1.0-dev.64+20261122.5c5947d"
 dependencies = [
  "axum",
  "http-body-util",
